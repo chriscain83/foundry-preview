@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sunset" x1="176" y1="0" x2="352" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFB608"/>
+      <stop offset="1" stop-color="#FF2553"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#000000"/>
+  <g fill="url(#sunset)">
+    <rect x="176" y="128" width="64" height="256"/>
+    <rect x="176" y="128" width="176" height="60"/>
+    <rect x="176" y="232" width="140" height="56"/>
+  </g>
+</svg>
